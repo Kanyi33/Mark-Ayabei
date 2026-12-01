@@ -7,7 +7,7 @@ Files
   css/styles.css  all styling
   js/data.js      ALL CONTENT: films, other work, special projects, video links
   js/app.js       navigation, pages, player
-  media/          hero.jpg (Home banner, text removed - the name/titles are live text),
+  media/          hero-1.jpg to hero-4.jpg (Home banner slideshow; order and crop set by heroSlides in js/data.js),
                   portrait.jpg (Biography), plus posters / mp4 files
 
 Contact form (js/data.js)
