@@ -245,3 +245,8 @@ footer .w{align-items:center}
 
 
 .bio p{text-align:justify;text-align-last:left}
+.bio p.bl{text-align:left}
+
+/* biography photo: show the full image at its own proportions, no cropping */
+.ab .pt{aspect-ratio:auto;background:none;overflow:visible}
+.ab .pt img{height:auto;object-fit:fill;object-position:50% 50%}
