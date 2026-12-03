@@ -29,3 +29,5 @@ Film tiles are 16:9: set tile:"media/name.jpg" per film in js/data.js (use a fil
 Other work items without video show as text rows; add a vimeoId (4th value) or thumbnail (6th) to make them clickable tiles.
 
 ADDING LINKS: see the instructions given with this build (Vimeo ID in js/data.js: vimeo:'ID' for films, reelVimeo for the showreel, 4th value for Other work items).
+
+Film credits: each film in js/data.js has cr:[['Role','Name(s)'],...]; they show on the film page. Landscape posters need land:true.
