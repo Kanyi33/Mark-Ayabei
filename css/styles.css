@@ -231,15 +231,6 @@ footer .w{align-items:center}
 .fi svg{width:clamp(18px,2.2vw,22px);height:clamp(18px,2.2vw,22px);fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .fi:hover,.fi:focus-visible{color:var(--fg)}
 @media(max-width:560px){.fi{width:40px;height:40px}}
-/* gallery page: three across, uniform 4:3 crops, click to enlarge */
-.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(40px,4.5vw,56px) clamp(14px,2.4vw,38px)}
-.gp{display:block;width:100%;background:none;border:0;padding:0;text-align:center;cursor:zoom-in;color:inherit}
-.gp .im{overflow:hidden}
-.gp img{width:100%;height:auto;display:block}
-.gp:focus-visible{outline:2px solid var(--fg);outline-offset:4px}
-.gp .gc{display:block;margin-top:14px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
-@media(max-width:860px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.gal{grid-template-columns:1fr}}
 /* biography photo: landscape source cropped into the portrait frame, keeping the face in view */
 .ab .pt img{object-position:85% 30%}
 
@@ -253,3 +244,6 @@ footer .w{align-items:center}
 /* project thumbnails that use a still: fill the 16:9 frame, cropping the edges */
 .spi{position:relative}
 .spi img,.th .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+/* Special Projects tiles that open a video or a link */
+.spv{display:block;width:100%;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:inherit;cursor:pointer;text-decoration:none}
+.spv:focus-visible{outline:2px solid var(--fg);outline-offset:4px}
