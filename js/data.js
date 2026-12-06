@@ -56,7 +56,7 @@ WORK:[
 ['Short','SPENSA','','yt:RKU4FyAwm-E','','',''],
 ['Short','WHAT I LOVE ABOUT YOU Short Film','','yt:vpqZUFh0rjk','','',''],
 ['Short','Escape','','yt:6zBMBMlWtyA','','',''],
-['Doc','OSOTUA Tournament Film','','yt:o-JUMvGHlOs','','',''],
+['Doc','OSOTUA Tournament Film','','yt:o-JUMvGHlOs','','media/osotua.jpg',''],
 ['Doc','Goethe at 60','','yt:dwLZ4cQcljY','','',''],
 ['Commercial','Yallo Leather','','yt:Hl6FYOTHsNY','','',''],
 ['Commercial','Menthoplus','','yt:nOvjseAsZL8','','',''],
@@ -76,5 +76,5 @@ WORK:[
 ['Doc','Partners for the Future','Documentary · 2014 · Director, DP, producer'],
 ['Commercial','Tecno Kenya: Camon CX & CX Air','Commercial · 2017 · Director, DP, producer','','','','A viral campaign that played on jumbotrons across China and Kenya.'],
 ['Commercial','Travelstart Kenya','Online commercial · 2015 · Director, DP, producer','121586233','','','The first Kenyan skippable ad on YouTube.']],
-SP:[['Africa Avant Garde','A documentary made for CNN.','2022 · Director of photography','media/africa-avant-garde.jpg','https://edition.cnn.com/videos/world/2022/11/08/africa-avant-garde-installation-art-spc.cnn'],['Wakariru','The story of the Mau Mau women warriors.','2019 · Documentary · Official Selection'],['Amplitudes of Dawn','Art exhibition, Goethe Institut.','2023 · DP, producer, director','','yt:Qv7q56Ca5LA'],['All My Venue Days','','2022 · DP, producer, director'],['Sack Garden Project','','','','vimeo:108782826'],['Sisi Ni Hao: Photography Exhibition','','','','yt:UqaTDnw0raM']]
+SP:[['Africa Avant Garde','A documentary made for CNN.','2022 · Director of photography','media/africa-avant-garde.jpg','https://edition.cnn.com/videos/world/2022/11/08/africa-avant-garde-installation-art-spc.cnn'],['Wakariru','The story of the Mau Mau women warriors.','2019 · Documentary · Official Selection'],['Amplitudes of Dawn','Art exhibition, Goethe Institut.','2023 · DP, producer, director','media/amplitudes-of-dawn.jpg','yt:Qv7q56Ca5LA'],['All My Venue Days','','2022 · DP, producer, director'],['Sack Garden Project','','','','vimeo:108782826'],['Sisi Ni Hao: Photography Exhibition','','','','yt:UqaTDnw0raM']]
 };
