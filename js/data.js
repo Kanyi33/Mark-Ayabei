@@ -7,7 +7,7 @@ email:'ayabeimark@gmail.com',
 studio:'M-Studio',
 instagram:'markayabei',vimeoUser:'markayabei', imdb:'https://www.imdb.com/name/nm6503314/?ref_=fn_t_1',
 formAction:'',
-heroSlides:[['media/hero-1.jpg','50% 65%'],['media/hero-2.jpg','50% 50%'],['media/hero-3.jpg','50% 85%'],['media/hero-4.jpg','50% 50%'],['media/hero-5.jpg','50% 50%'],['media/hero-6.jpg','50% 50%'],['media/hero-7.jpg','50% 60%'],['media/hero-8.jpg','50% 50%'],['media/hero-9.jpg','50% 55%'],['media/hero-10.jpg','50% 50%'],['media/hero-11.jpg','30% 50%']],
+heroSlides:[['media/hero-1.jpg','50% 65%'],['media/hero-12.jpg','50% 50%'],['media/hero-2.jpg','50% 50%'],['media/hero-13.jpg','50% 50%'],['media/hero-3.jpg','50% 85%'],['media/hero-14.jpg','50% 50%'],['media/hero-4.jpg','50% 10%'],['media/hero-15.jpg','50% 50%'],['media/hero-5.jpg','50% 50%'],['media/hero-16.jpg','50% 50%'],['media/hero-6.jpg','50% 50%'],['media/hero-17.jpg','50% 20%'],['media/hero-7.jpg','50% 60%'],['media/hero-18.jpg','50% 50%'],['media/hero-8.jpg','50% 50%'],['media/hero-19.jpg','50% 50%'],['media/hero-9.jpg','50% 55%'],['media/hero-20.jpg','50% 50%'],['media/hero-10.jpg','50% 0%'],['media/hero-11.jpg','30% 50%']],
 portrait:'media/portrait.jpg',
 
 contactImage:'media/contact.jpg',

@@ -247,3 +247,6 @@ footer .w{align-items:center}
 /* Special Projects tiles that open a video or a link */
 .spv{display:block;width:100%;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:inherit;cursor:pointer;text-decoration:none}
 .spv:focus-visible{outline:2px solid var(--fg);outline-offset:4px}
+
+.lead:has(.hl){row-gap:14px}
+.lead .hl{grid-column:1/-1;max-width:none;margin:0;font-size:13px;line-height:1.6}
