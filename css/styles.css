@@ -250,3 +250,8 @@ footer .w{align-items:center}
 
 .lead:has(.hl){row-gap:14px}
 .lead .hl{grid-column:1/-1;max-width:none;margin:0;font-size:13px;line-height:1.6}
+
+.cr dl>div,.cr dt,.cr dd{min-width:0;overflow-wrap:anywhere}
+
+.laurels{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(16px,3vw,48px);margin:clamp(40px,6vw,80px) 0 clamp(24px,3vw,40px)}
+.laurels img{display:block;height:clamp(96px,12vw,170px);width:auto}
