@@ -254,4 +254,8 @@ footer .w{align-items:center}
 .cr dl>div,.cr dt,.cr dd{min-width:0;overflow-wrap:anywhere}
 
 .laurels{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(16px,3vw,48px);margin:clamp(40px,6vw,80px) 0 clamp(24px,3vw,40px)}
-.laurels img{display:block;height:clamp(96px,12vw,170px);width:auto}
+.laurels img{display:block;height:clamp(64px,8vw,110px);width:auto}
+.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.sgi{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%}
+.sgi img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.laurels+.lh{text-align:center;margin:calc(-1*clamp(24px,3vw,40px) + 14px) 0 clamp(24px,3vw,40px)}
