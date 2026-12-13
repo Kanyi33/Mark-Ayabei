@@ -259,3 +259,46 @@ footer .w{align-items:center}
 .sgi{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%}
 .sgi img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .laurels+.lh{text-align:center;margin:calc(-1*clamp(24px,3vw,40px) + 14px) 0 clamp(24px,3vw,40px)}
+.pk-s{padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--ln);margin-top:clamp(28px,4vw,48px)}
+.pk-h{font-size:clamp(20px,2.4vw,28px);font-weight:400;letter-spacing:.08em;text-transform:uppercase;margin:0 0 clamp(20px,3vw,32px)}
+.pk-2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,32px);margin-top:20px}
+.pk-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,24px)}
+.pk-wide{margin-top:20px}
+.pk-card{padding:clamp(18px,2.5vw,28px);border-top:3px solid var(--ac);background:#F3F1EC}
+.pk-card .cap{margin:0}
+.pk-card dl{margin-top:12px}
+.pk-card dl>div{padding:10px 0;border-bottom:1px solid var(--ln)}
+.pk-card dl>div:first-child{padding-top:4px}
+.pk-card dt{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+.pk-card dd{margin:2px 0 0;font-size:14px;overflow-wrap:anywhere}
+.pk-dark{background:#141414;color:#fff;border-top-color:#141414}
+.pk-dark .cap,.pk-dark dt{color:#b8b3a6}
+.pk-dark dd{color:#fff}
+.pk-dark dl>div{border-bottom-color:#333}
+.pk-gold{color:#d9b56a}
+.pk-hd{font-size:clamp(17px,2vw,22px);line-height:1.4;margin:10px 0 0}
+.pk-cred dl{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.pk-s .tl{margin-top:12px}
+@media (max-width:800px){.pk-2,.pk-3{grid-template-columns:1fr}.pk-cred dl{grid-template-columns:1fr}}
+
+.pk-card dd a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;overflow-wrap:anywhere}
+.pk-card dd a:hover{text-decoration-thickness:2px}
+
+/* Maasai Eunoto film page: header full width on one line, poster and trailer side by side */
+@media(min-width:1000px){
+.fd.pkf{grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto auto auto;column-gap:clamp(28px,4vw,64px);row-gap:28px}
+.fd.pkf .fx{grid-column:1/-1;grid-row:1}
+.fd.pkf .fx h1.t{white-space:nowrap}
+.fd.pkf .fpb{grid-column:1;grid-row:2;width:fit-content}
+.fd.pkf .fv{grid-column:2;grid-row:2}
+.fd.pkf .cr{grid-column:1/-1;grid-row:3}
+.fd.pkf .fa{grid-column:1/-1;grid-row:4}
+}
+@media(max-width:999px){
+.fd.pkf{grid-template-columns:minmax(0,1fr)}
+.fd.pkf .fx{grid-column:1/-1;grid-row:1}
+.fd.pkf .fv{grid-column:1/-1;grid-row:2}
+.fd.pkf .fpb{grid-column:1/-1;grid-row:3;width:clamp(140px,44vw,220px)}
+.fd.pkf .cr{grid-column:1/-1;grid-row:4}
+.fd.pkf .fa{grid-column:1/-1;grid-row:5}
+}
