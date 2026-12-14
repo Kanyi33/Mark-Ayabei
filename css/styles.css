@@ -286,19 +286,35 @@ footer .w{align-items:center}
 
 /* Maasai Eunoto film page: header full width on one line, poster and trailer side by side */
 @media(min-width:1000px){
-.fd.pkf{grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto auto auto;column-gap:clamp(28px,4vw,64px);row-gap:28px}
+.fd.pkf{grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto auto auto auto auto;column-gap:clamp(28px,4vw,64px);row-gap:14px}
 .fd.pkf .fx{grid-column:1/-1;grid-row:1}
+.fd.pkf .fx h1.t{font-family:"Playfair Display",Georgia,serif;font-weight:400}
 .fd.pkf .fx h1.t{white-space:nowrap}
-.fd.pkf .fpb{grid-column:1;grid-row:2;width:fit-content}
-.fd.pkf .fv{grid-column:2;grid-row:2}
-.fd.pkf .cr{grid-column:1/-1;grid-row:3}
-.fd.pkf .fa{grid-column:1/-1;grid-row:4}
+.fd.pkf .pkst{grid-column:1/-1;grid-row:4}
+.fd.pkf .fpb{grid-column:1;grid-row:3;width:fit-content}
+.fd.pkf .fv{grid-column:2;grid-row:3}
+.fd.pkf .cr{grid-column:1/-1;grid-row:5}
+.fd.pkf .fa{grid-column:1/-1;grid-row:6}
 }
 @media(max-width:999px){
 .fd.pkf{grid-template-columns:minmax(0,1fr)}
 .fd.pkf .fx{grid-column:1/-1;grid-row:1}
 .fd.pkf .fv{grid-column:1/-1;grid-row:2}
+.fd.pkf .pkst{grid-column:1/-1;grid-row:4}
 .fd.pkf .fpb{grid-column:1/-1;grid-row:3;width:clamp(140px,44vw,220px)}
-.fd.pkf .cr{grid-column:1/-1;grid-row:4}
-.fd.pkf .fa{grid-column:1/-1;grid-row:5}
+.fd.pkf .cr{grid-column:1/-1;grid-row:5}
+.fd.pkf .fa{grid-column:1/-1;grid-row:6}
 }
+
+/* press list: headline as link, with a read/view label */
+.pr{color:var(--ac)}
+.pr .ph{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.pr .pm{margin-left:10px;font-size:13px;white-space:nowrap}
+.pr:hover .ph{text-decoration-thickness:2px}
+/* Maasai Eunoto stat boxes */
+.pkst{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));background:#f3f3f3;border:1px solid #ddd;border-radius:6px;padding:14px 0}
+.pkst>div{text-align:center;position:relative;padding:0}
+.pkst>div+div:before{content:"";position:absolute;left:0;top:6px;bottom:6px;border-left:1px solid #ccc}
+.pkst b{display:block;font-size:clamp(24px,1.8vw,32px);line-height:1.1;font-weight:400;color:#111}
+.pkst span{display:block;margin-top:2px;font-size:clamp(13px,1vw,17px);line-height:1.3;color:var(--mu)}
+.fd.pkf .fx h1.t{font-family:"Playfair Display",Georgia,serif;font-weight:400}

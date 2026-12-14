@@ -13,6 +13,7 @@ PK:{'maasai-eunoto': {
     role: 'Kire Godal',
     run: '34 minutes',
     teaser: '1136375183',
+    stats: [['21', 'Festival Selections'], ['11', 'International Awards']],
     details: [
       ['Title', 'Maasai Eunoto'],
       ['Format', 'Documentary Short'],
@@ -160,7 +161,7 @@ WORK:[
 ['TV','Rush','TV series · 2013 · Camera operator · Nominated, Africa Magic Viewers Choice Awards','','','','A series empowering a new generation of African women; the first African English-language show translated into French and Portuguese.'],
 ['Doc','Maasai Eunoto','Feature documentary · 2025 · Camera department, post · Best Ethnographic Film, ORION','','','media/maasai-eunoto-poster.jpg','A Maasai rite-of-passage ceremony filmed on the Kenya–Tanzania border, in collaboration with photographers Carol Beckwith and Angela Fisher.'],
 ['Doc','KPMG East Africa at 70','Documentary · 2019 · Director, DP, producer','yt:dzSlNlpCmsY','','media/kpmg-east-africa-at-70.jpg','Celebrating 70 years of service in East Africa and the unveiling of its Sudan subsidiary. Shot in Kenya, Uganda and Rwanda.'],
-['Doc','Black Women in Media','Documentary · 2016 · DP, producer · African Channel','483246098','','','In Focus: a documentary celebrating African and African American women writers, producers and directors. Premiered during Black History Month in the US; on African Channel and Apple TV+.'],
+['Doc','In Focus: Black Women in Media','Documentary · 2016 · DP, producer · African Channel','483246098','','','In Focus: a documentary celebrating African and African American women writers, producers and directors. Premiered during Black History Month in the US; on African Channel and Apple TV+.'],
 ['Doc','Partners for the Future','Documentary · 2014 · Director, DP, producer'],
 ['Commercial','Tecno Kenya: Camon CX & CX Air','Commercial · 2017 · Director, DP, producer','','','','A viral campaign that played on jumbotrons across China and Kenya.'],
 ['Commercial','Travelstart Kenya','Online commercial · 2015 · Director, DP, producer','121586233','','','The first Kenyan skippable ad on YouTube.']],
