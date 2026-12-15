@@ -324,3 +324,6 @@ footer .w{align-items:center}
 
 /* Maasai page, desktop: poster takes a quarter of the row and the trailer three quarters, at any width */
 @media (min-width:1000px){.fd.pkf{grid-template-columns:minmax(0,1fr) minmax(0,3fr)}.fd.pkf .fpb{width:100%}.fd.pkf .fpb img{height:auto;width:100%;max-width:none}}
+
+/* landscape posters on phones: stack title and poster full width so they do not overlap */
+@media (max-width:999px){.fd .fx,.fd .fpb.land{grid-column:1/-1}}
