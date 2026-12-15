@@ -54,7 +54,10 @@ PK:{'maasai-eunoto': {
       ['Winner · Best Ethnographic Film', 'Orion International Film Festival', 'Berlin, Germany'],
       ['Winner · Best Ethnographic Film', 'VastFilm Festival', 'Buenos Aires, Argentina'],
       ['Winner · Short Film East Africa', 'Djarfogo International Film Festival', 'Cape Verde, Africa'],
-      ['Winner · Documentary Short', 'Osaka International Film Festival', 'Osaka, Japan']
+      ['Winner · Documentary Short', 'Osaka International Film Festival', 'Osaka, Japan'],
+      ['Winner · Jury Award', 'Varese Archeo Film Festival', 'Italy'],
+      ['Winner · Audience Award', 'Varese Archeo Film Festival', 'Italy'],
+      ['Community & Cultural Heritage Award', '3rd FEST5 International Film Festival, 2026', '']
     ],
     selections: [
       ['Finalist · Best Documentary Short', 'Arquiteturas Film Festival', 'Porto, Portugal'],
@@ -67,7 +70,8 @@ PK:{'maasai-eunoto': {
       ['Official Selection', 'Emerging Lens Cultural Film Festival', 'Nova Scotia, Canada'],
       ['Official Selection', 'Tokyo International Cinema Awards', 'Tokyo, Japan'],
       ['Official Selection', 'Ethnographic Ilinden Days Macedonia Film Festival', 'Bitola, Macedonia'],
-      ['Official Selection', 'Ethnografilm Paris', 'Paris, France']
+      ['Official Selection', 'Ethnografilm Paris', 'Paris, France'],
+      ['Official Selection', 'Balinale International Film Festival', 'Bali, Indonesia']
     ],
     specs: [
       ['Runtime', '34 minutes'],
@@ -102,7 +106,6 @@ AWARDS:[
 ['2026','Maasai Eunoto · Community & Cultural Heritage Award'],
 ['2026','Maasai Eunoto · Winner, Jury & Audience Award · Varese Archeo Film Festival, Italy'],
 ['2025','Maasai Eunoto · Best Ethnographic Film · ORION International Film Festival, Berlin'],
-['2025','Maasai Eunoto · Best Cinematography · ORION International Film Festival, Berlin'],
 ['2025','Maasai Eunoto · Best Ethnographic Film · VastFilm Festival, Buenos Aires, Argentina'],
 ['2025','Maasai Eunoto · Official Selection · Balinale International Film Festival, Bali, Indonesia'],
 ['2025','Maasai Eunoto · Finalist · Balinale International Film Festival, Bali, Indonesia'],
@@ -127,7 +130,7 @@ AWARDS:[
 ['2014','Rush · Best TV Series, nominated · Africa Magic Viewers Choice Awards']],
 EDU:['Associate Degree, Advanced Film and Television Production. MoFORCE Training for Television & Film, Mohammed Amin Foundation, Nairobi','Diploma in Graphic Design (minor in animation). Graffins College, Nairobi'],
 FILMS:{
-sage:{cat:'Short',t:'Sage',sub:'',tone:'--t3',type:'Short film',y:'2016',run:'',role:'DP, producer',src:'',vimeo:'',poster:'',syn:'',aw:[['2016','Riverwood Awards','Best Sound']],pr:[],bts:'LCetsMkiMiA'},
+sage:{cat:'Short',t:'Sage',sub:'',tone:'--t3',type:'Short film',y:'2016',run:'',role:'DP, producer',src:'',vimeo:'',poster:'media/film-stills/sage.jpg',tile:'media/film-stills/sage-t.jpg',syn:'',aw:[['2016','Riverwood Awards','Best Sound']],pr:[],bts:'LCetsMkiMiA'},
 'every-picture-needs-a-frame':{cat:'Doc',t:'Every Picture Needs a Frame',sub:'',tone:'--t2',type:'Documentary',y:'2025',run:'',role:'DP, co-producer',src:'',vimeo:'',yt:'rOFfRJGVUhM',poster:'media/every-picture-poster.jpg',tile:'media/every-picture-tile.jpg',aw:[],pr:[],
 cr:[['Production','A Homemade Productions'],['A film by','Lucy Chodota'],['Executive producer','Sasha Barabanov'],['Producers','Mark Ayabei, Lucy Chodota, Mwangi Alex'],['Director of photography','Mark Ayabei'],['Editor','Mwangi Alex'],['Graphics designer','Lukas Makau'],['Still photographer','Jed Kamuyu'],['Special thanks','Wangechi Mutu, Mario Lazzaroni, Marieke Samallo']]},
 clench:{bts:'hOee75HswQw',cat:'Short',t:'Clench',sub:'Life of a Creative',tone:'--t1',type:'Short film',y:'2018',run:'',role:'Director, DP, producer, writer',src:'',vimeo:'',yt:'d9fOd5eaEL4',poster:'media/clench-poster.jpg',tile:'media/clench-tile.jpg',aw:[['2018','Riverwood Awards','Best Short Film, Best Score (nominated)'],['2018','Kalasha Awards','Best Score (nominated)'],['2018','Silicon Valley African Film Festival, California','Official Selection'],['2018','Zanzibar International Film Festival','Official Selection']],pr:[],
@@ -142,15 +145,15 @@ cr:[['Presented by','Kalabars Originals'],['Production','123 Sketches'],['Produc
 sauti:{cat:'Doc',t:'Sauti',sub:'Gifted, Different, Unsilenced',tone:'--t1',type:'Documentary',y:'',run:'',role:'Production consultant, assistant editor',src:'',vimeo:'',yt:'UNjYSEpbEiM',poster:'media/sauti-poster.jpg',tile:'media/sauti-tile.jpg',land:true,aw:[['2020','Silicon Valley African Film Festival, California','Best Documentary Finalist']],pr:[],
 cr:[['Presented by','A Ketebul Music film in association with Hivos'],['Featuring','Awilo Mike, Gargar, Kamanu M’tuamwari, Michel Ongaro'],['Directed by','Patrick ‘Sapat’ Opips'],['Produced by','Steve ‘64’ Kivutia'],['Executive producer','Tabu Osusa'],['Director of photography','Martin ‘Drix’ Muyeshi'],['Scripted by','Steve ‘64’ Kivutia, Patrick ‘Sapat’ Opips, Martin ‘Drix’ Muyeshi'],['Research','Kahithe Kiiru'],['Production consultant','Mark Ayabei'],['Edited by','Patrick ‘Sapat’ Opips'],['Assistant editors','Martin ‘Drix’ Muyeshi, Mark Ayabei, Steve ‘64’ Kivutia'],['Original music','Produced, recorded & arranged by Stefano Sita Nne for Ketebul Music']]},'osotua-tournament-film':{land:true,cat:'Doc',t:'OSOTUA Tournament Film',sub:'Soralo Documentary',tone:'--t3',type:'',y:'2026',run:'',role:'',src:'',vimeo:'',yt:'o-JUMvGHlOs',poster:'media/osotua.jpg',tile:'media/osotua.jpg',syn:'',link:'',linkLabel:'',aw:[],pr:[],cr:[['Director, producer, director of photography','Mark Ayabei'],['Drone pilot','Ian Njiru'],['Editor','Jed Kamuyu']]},'kpmg-east-africa-at-70':{land:true,cat:'Doc',t:'KPMG East Africa at 70',sub:'',tone:'--t2',type:'Documentary',y:'2019',run:'',role:'',src:'',vimeo:'',yt:'dzSlNlpCmsY',poster:'media/kpmg-east-africa-at-70.jpg',tile:'media/kpmg-east-africa-at-70.jpg',syn:'Celebrating 70 years of service in East Africa and the unveiling of its Sudan subsidiary. Shot in Kenya, Uganda and Rwanda.',link:'',linkLabel:'',aw:[],pr:[],cr:[['Director, producer, director of photography','Mark Ayabei'],['Sound recordist','Steve ‘64’ Kivutia'],['Production manager','Joseph Njue'],['Photographer','Jed Kamuyu'],['Editor','Emanuel Ngungu Nzoka']]},'goethe-at-60':{cat:'Doc',t:'Goethe at 60',sub:'',tone:'--t3',type:'Documentary',y:'2023',run:'',role:'',src:'',vimeo:'',yt:'dwLZ4cQcljY',poster:'media/goethe-at-60.jpg',tile:'media/goethe-at-60.jpg',syn:'',link:'',linkLabel:'',aw:[],pr:[],land:true,cr:[['Director, producer, director of photography','Mark Ayabei'],['Camera operator','Emanuel Ngungu Nzoka'],['Editor','Emanuel Ngungu Nzoka'],['Photographer','Humphrey Gateri']]}},
 WORK:[
-['Short','SPENSA','','yt:RKU4FyAwm-E','','',''],
-['Short','WHAT I LOVE ABOUT YOU Short Film','','yt:vpqZUFh0rjk','','',''],
+['Short','SPENSA','','yt:RKU4FyAwm-E','','media/film-stills/spensa-t.jpg',''],
+['Short','WHAT I LOVE ABOUT YOU Short Film','','yt:vpqZUFh0rjk','','media/film-stills/what-i-love-about-you-t.jpg',''],
 ['Short','Escape','','yt:6zBMBMlWtyA','','',''],
 ['Doc','OSOTUA Tournament Film','','yt:o-JUMvGHlOs','','media/osotua.jpg',''],
 ['Doc','Goethe at 60','','yt:dwLZ4cQcljY','','',''],
-['Commercial','Yallo Leather','','yt:Hl6FYOTHsNY','','',''],
-['Commercial','Menthoplus','','yt:nOvjseAsZL8','','',''],
-['Commercial','Parle Biscuits','','yt:ad6ddA7YyUU','','',''],
-['Commercial','KCA University TV commercial','','yt:8bKKFi3kzkA','','',''],
+['Commercial','Yallo Leather','','yt:Hl6FYOTHsNY','','media/film-stills/yallo-leather-t.jpg',''],
+['Commercial','Menthoplus','','yt:nOvjseAsZL8','','media/film-stills/menthoplus-t.jpg',''],
+['Commercial','Parle Biscuits','','yt:ad6ddA7YyUU','','media/film-stills/parle-biscuits-t.jpg',''],
+['Commercial','KCA University TV commercial','','yt:8bKKFi3kzkA','','media/film-stills/kca-university-t.jpg',''],
 ['TV','The Yard','','yt:vUkgmezLIWE','','',''],
 ['Feature','The Fifth Estate','Feature film · 2013 · Camera department','yt:YQOiS_l_0Jk','','','A DreamWorks thriller directed by Academy Award winner Bill Condon, starring Benedict Cumberbatch.'],
 ['Feature','Memories of Lamu','Feature documentary · 2025 – present · Camera department, producer, post','','','','A feature documentary celebrating African cultures, made in collaboration with photographers Carol Beckwith and Angela Fisher.'],
@@ -161,10 +164,11 @@ WORK:[
 ['TV','Rush','TV series · 2013 · Camera operator · Nominated, Africa Magic Viewers Choice Awards','','','','A series empowering a new generation of African women; the first African English-language show translated into French and Portuguese.'],
 ['Doc','Maasai Eunoto','Feature documentary · 2025 · Camera department, post · Best Ethnographic Film, ORION','','','media/maasai-eunoto-poster.jpg','A Maasai rite-of-passage ceremony filmed on the Kenya–Tanzania border, in collaboration with photographers Carol Beckwith and Angela Fisher.'],
 ['Doc','KPMG East Africa at 70','Documentary · 2019 · Director, DP, producer','yt:dzSlNlpCmsY','','media/kpmg-east-africa-at-70.jpg','Celebrating 70 years of service in East Africa and the unveiling of its Sudan subsidiary. Shot in Kenya, Uganda and Rwanda.'],
-['Doc','In Focus: Black Women in Media','Documentary · 2016 · DP, producer · African Channel','483246098','','','In Focus: a documentary celebrating African and African American women writers, producers and directors. Premiered during Black History Month in the US; on African Channel and Apple TV+.'],
+['Doc','In Focus: Black Women in Media','Documentary · 2016 · DP, producer · African Channel','483246098','','media/film-stills/in-focus-black-women-t.jpg','In Focus: a documentary celebrating African and African American women writers, producers and directors. Premiered during Black History Month in the US; on African Channel and Apple TV+.'],
 ['Doc','Partners for the Future','Documentary · 2014 · Director, DP, producer'],
-['Commercial','Tecno Kenya: Camon CX & CX Air','Commercial · 2017 · Director, DP, producer','','','','A viral campaign that played on jumbotrons across China and Kenya.'],
-['Commercial','Travelstart Kenya','Online commercial · 2015 · Director, DP, producer','121586233','','','The first Kenyan skippable ad on YouTube.']],
+['Commercial','Tecno Kenya: Camon CX & CX Air','Commercial · 2017 · Director, DP, producer','yt:YWIWVH692_k','','media/film-stills/techno-camon-cx-t.jpg','A viral campaign that played on jumbotrons across China and Kenya.'],
+['Commercial','Travelstart Kenya','Online commercial · 2015 · Director, DP, producer','121586233','','media/film-stills/travelstart-kenya-t.jpg','The first Kenyan skippable ad on YouTube.'],
+['Doc','The Spirit of the Rhino Charge 2026','Documentary · 2026','yt:dYZ5IyyrVF8','','media/rhino-charge-2026.jpg','']],
 SP:[['Africa Avant Garde','A documentary made for CNN.','2022 · Director of photography','media/africa-avant-garde.jpg','https://edition.cnn.com/videos/world/2022/11/08/africa-avant-garde-installation-art-spc.cnn'],['Wakariru','The story of the Mau Mau women warriors.','2019 · Documentary · Official Selection'],['Amplitudes of Dawn','Art exhibition, Goethe Institut.','2023 · DP, producer, director','media/amplitudes-of-dawn.jpg','yt:Qv7q56Ca5LA'],['All My Venue Days','','2022 · DP, producer, director'],['Sack Garden Project','','','','vimeo:108782826'],['Sisi Ni Hao: Photography Exhibition','','','','yt:UqaTDnw0raM']],
 PRESS:[['Kenya Film Commission','Kenyan filmmaker Mark Ayabei feted in California, USA','https://kenyafilmcommission.go.ke/news/kenyan-filmmaker-mark-ayabei-feted-in-california-usa/'],['Kenyan Vibe','Filmmaker Mark Ayabei Honored In California, Visits Universal Studios','https://www.kenyanvibe.com/filmmaker-mark-ayabei-honored-in-california-visits-universal-studios/'],['The EastAfrican','Kenyans descend on ZIFF','https://www.theeastafrican.co.ke/tea/magazine/kenyans-descend-on-ziff-1397664'],['MediaNews4U','ZIFF 2018: Official Selection Announced','https://www.medianews4u.com/ziff-2018-official-selection-announced/'],['ADMI Africa on X','Post on X','https://x.com/ADMIafrica/status/1018765650465042433'],['Daily Nation:','“Clench” makes ZIFF','media/press-daily-nation-clench.jpg','viewer']]
 };
