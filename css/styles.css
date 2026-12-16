@@ -327,3 +327,9 @@ footer .w{align-items:center}
 
 /* landscape posters on phones: stack title and poster full width so they do not overlap */
 @media (max-width:999px){.fd .fx,.fd .fpb.land{grid-column:1/-1}}
+
+/* IMDb-style production status */
+.stt{display:flex;align-items:center;gap:10px;margin:18px 0 0;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.stt:before{content:"";width:4px;height:18px;background:#F5C518;flex:none}
+
+.pvid{background:none;border:0;padding:0;font:inherit;color:inherit;width:100%;cursor:pointer}
