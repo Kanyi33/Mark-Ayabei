@@ -12,6 +12,34 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Playfair+Display:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
+<script>
+/* Desktop (1024px and up): zoom the whole page so it lays out exactly as a 1536px-wide window does.
+   Viewport-based sizes read layout-based variables so nothing is scaled twice. Below 1024px the zoom is removed. */
+(function(){
+  var REF=1536,ROOT=document.documentElement;
+  var supported=false;
+  try{supported=!!(window.CSS&&CSS.supports&&CSS.supports('zoom','1'))}catch(e){}
+  function fit(){
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      if(supported&&w>=1024){
+        var z=w/REF;
+        ROOT.style.zoom=z;
+        ROOT.style.setProperty('--vw',(REF/100)+'px');
+        ROOT.style.setProperty('--vh',(REF*9/16/100)+'px');
+        ROOT.style.setProperty('--vf',(h/z/100)+'px');
+      }else{
+        ROOT.style.zoom='';
+        ROOT.style.removeProperty('--vw');
+        ROOT.style.removeProperty('--vh');
+        ROOT.style.removeProperty('--vf');
+      }
+    }catch(e){}
+  }
+  fit();
+  addEventListener('resize',fit);
+})();
+</script>
 </head>
 <body>
 <header><div class="w"><a class="logo" href="#home">Mark Ayabei <span>| Cinematographer | Producer | Director</span></a><button class="mb" id="mb" aria-expanded="false" aria-controls="nv">Menu</button><nav id="nv" aria-label="Main"></nav></div></header>
